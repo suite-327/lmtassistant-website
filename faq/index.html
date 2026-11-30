@@ -89,12 +89,12 @@
         <h2>Scanning and AI</h2>
         <details id="scanning">
             <summary>How does document scanning work?</summary>
-            <p>Point your camera at a receipt, tax form, credential, insurance document, intake form or booking screenshot, and the app fills in the details for you to check. Where your phone supports it, the reading happens on the phone. If it cannot read a receipt, tax form, credential or insurance document, the app asks before sending that image to Amazon Web Services (AWS), where an AI model on Amazon Bedrock reads it. In the web version at app.lmtassistant.com, the file you choose is sent to AWS after you agree once for your account. Booking screenshots, intake forms, dictation and session summaries are never sent.</p>
+            <p>Point your camera at a receipt, tax form, credential, insurance document, intake form or booking screenshot, and the app fills in the details for you to check. Where your phone supports it, the reading happens on the phone. If it cannot read a receipt, tax form, credential or insurance document, the app asks before sending that file to be read. App version 1.0.40 or earlier (including 1.0.38) sends it to OpenAI. Later versions send it to Amazon Web Services (AWS), where an AI model on Amazon Bedrock reads it. In the web version at app.lmtassistant.com, the file you choose is sent to AWS after you agree once for your account. Booking screenshots, intake forms, dictation and session summaries are never sent.</p>
         </details>
 
         <details>
             <summary>Are my scans used to train AI models?</summary>
-            <p>Images are sent to AWS only with your permission. AWS states that Amazon Bedrock does not use requests to train models or share them with model providers. You can always type the details in instead.</p>
+            <p>Files are sent only with your permission. App version 1.0.40 or earlier sends them to OpenAI, whose API terms say they are not used to train its models. Later versions and the web version send them to AWS. AWS states that Amazon Bedrock does not use requests to train models or share them with model providers. You can always type the details in instead.</p>
         </details>
 
         <h2>Features</h2>
