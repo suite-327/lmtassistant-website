@@ -43,7 +43,7 @@
     <main class="doc">
         <span class="eyebrow">Legal</span>
         <h1>Privacy Policy</h1>
-        <p class="updated">Last updated December 15, 2026</p>
+        <p class="updated">Last updated December 21, 2026</p>
 
         <p class="lede">How LMT Assistant handles your information, and the information you keep about your clients.</p>
         <p>LMT Assistant is made by Suite 327 Development LLC ("we", "us"). This policy covers the LMT Assistant app and the online booking pages it publishes at book.lmtassistant.com. It applies to two groups of people: <strong>therapists</strong> who use the app, and the <strong>clients</strong> whose details therapists keep in it or who use a therapist's booking page.</p>
@@ -59,6 +59,7 @@
             <li><strong>Business details:</strong> business name, services, prices, hours, locations, payment handles and booking-page settings.</li>
             <li><strong>Records you keep:</strong> clients, appointments, intake and consent forms, SOAP notes, invoices, income, expenses, mileage, credentials, professional contacts, and the photos and documents you upload.</li>
             <li><strong>Subscription status:</strong> whether you have an active subscription, from Apple through RevenueCat. We never see your payment card.</li>
+            <li><strong>Online payments, if you turn them on:</strong> your Stripe account identifier and whether it is ready to take payments, and for each payment the amount, the date, whether it was a deposit, a full payment or a payment link, and whether it was later refunded or disputed. We never see a client's card details.</li>
             <li><strong>Technical data:</strong> a push notification token for your device, and crash reports.</li>
         </ul>
         <h3>About clients</h3>
@@ -99,6 +100,16 @@
         <p>Before the assistant first sends something you typed to AWS to read it as an expense or income entry, it asks you once. If you answer "Not now", nothing is sent for reading and you can type the entry in yourself. You can withdraw your agreement at any time in Settings, under Privacy &amp; Security.</p>
         <p>AI results can be wrong. Check what the app fills in before you save it.</p>
 
+        <h2>Online payments</h2>
+        <p>Online payments are optional. A therapist who turns them on takes card payments from clients through Stripe, into the therapist's own Stripe account. The therapist is the seller, and Stripe processes the payment for them.</p>
+        <ul>
+            <li><strong>What Stripe collects from the person paying:</strong> the card details and the contact and billing details Stripe asks for on its own payment page, and information about the device used. Stripe handles these under <a href="https://stripe.com/privacy" rel="noopener">Stripe's Privacy Policy</a>. We never receive or store card numbers.</li>
+            <li><strong>What we send Stripe:</strong> the amount, a plain label ("Appointment", "Appointment deposit" or "Appointment balance"), which Stripe account the payment is for, and reference numbers that mean nothing outside our system. We do not send Stripe the client's name, phone number, address or notes, or the name of the service booked.</li>
+            <li><strong>What we receive and keep:</strong> the amount, the date, the kind of payment, Stripe's reference numbers for it, and whether it was later refunded or disputed, stored with the appointment it belongs to. We use this to mark the appointment paid and to keep the therapist's income records.</li>
+            <li><strong>Our fee:</strong> we receive 2% of each online payment, taken from the therapist's share. The person paying pays the therapist's price and nothing more.</li>
+        </ul>
+        <p>Payment records are part of the therapist's records and are kept and deleted with them, as described under "How long we keep it". Stripe keeps its own records of each payment under its own policy, whatever happens to the account here.</p>
+
         <h2>Companies that handle data for us</h2>
         <p>We use these service providers. Each receives only what it needs for its job.</p>
         <div class="table-wrap">
@@ -114,6 +125,7 @@
                 <tr><td>Google</td><td>Sign in with Google</td><td>Your sign-in, if you choose it</td></tr>
                 <tr><td>Expo</td><td>Android notifications</td><td>Notification text</td></tr>
                 <tr><td>Twilio</td><td>Booking text messages, where turned on</td><td>The phone number and the message, which gives the date and time but no client details</td></tr>
+                <tr><td>Stripe</td><td>Online payments to a therapist, where the therapist turns them on</td><td>From us: the amount, a plain label, the therapist's Stripe account and reference numbers. From the person paying, directly: the card, contact and billing details entered on Stripe's payment page</td></tr>
                 <tr><td>RevenueCat</td><td>Subscription management</td><td>Your subscription status and an account identifier</td></tr>
                 <tr><td>Sentry</td><td>Crash reports</td><td>Technical details of a crash, with personal data switched off and client text removed</td></tr>
             </tbody>
@@ -138,7 +150,7 @@
         <p>Depending on where you live, including Washington, Nevada and California, you may have further rights over your personal or health-related information. Email <a href="mailto:support@lmtassistant.com">support@lmtassistant.com</a> to use them. We will not treat you differently for doing so.</p>
 
         <h2>If you are a therapist's client</h2>
-        <p>Your therapist decides what is recorded about you and controls those records. To see, correct or delete them, contact your therapist. If you cannot reach them, email us and we will pass your request on and help them respond.</p>
+        <p>Your therapist decides what is recorded about you and controls those records. To see, correct or delete them, contact your therapist. If you paid a therapist online, the payment was made to your therapist through Stripe; ask your therapist about a refund, and see "Online payments" above for what is shared. If you cannot reach them, email us and we will pass your request on and help them respond.</p>
 
         <h2>Children</h2>
         <p>The app is for licensed professionals and is not meant for anyone under 18. We do not knowingly collect information from children through the app. A therapist may keep records about clients who are minors, with the consent their practice requires.</p>
